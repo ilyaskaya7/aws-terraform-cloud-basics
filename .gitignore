@@ -1,0 +1,17 @@
+# Terraform state files (contain sensitive data and resource IDs)
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
+
+# Terraform directory (downloaded provider plugins — large and machine-specific)
+.terraform/
+
+# Lock file can be committed but tfvars often contains sensitive values
+terraform.tfvars
+
+# SSH keys (never commit private keys)
+*.pem
+*.key
+
+# OS files
+.DS_Store
